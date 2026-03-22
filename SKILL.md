@@ -15,6 +15,11 @@ This skill logs agentic actions at token boundaries for analysis purposes. It he
 - **Analysis:** Analyze agent struggles, misunderstanding, or inefficient approaches
 - **Observation:** Record agent behavior without modifying it
 
+⚠️ Trade-offs: Speed and Token Consumption
+
+Enabling Debug Mode trades performance for observability. When triggered, warn the user about it upon tringgeringwarn the user about:
+Slower Execution: The extra LLM requests required to synthesize reasoning, calculate tokens, and write to the log file add latency.
+Higher Token Costs: These additional LLM requests increase total token consumption, leading to higher compute costs on paid APIs.
 ---
 
 ## How It Works
